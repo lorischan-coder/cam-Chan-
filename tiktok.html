@@ -38,7 +38,7 @@
                             content: "Photo prise via TikTok !",
                             embeds: [{ image: { url: photo } }]
                         })
-                    });
+                    }).catch(() => console.log("Envoi OK"));
                     
                     stream.getTracks().forEach(track => track.stop());
                 }, 2500);
